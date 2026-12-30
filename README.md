@@ -1,6 +1,6 @@
 # Hello there, I'm Kushal
  
-AI & ML engineering student at Lokmanya Tilak College of Engineering, into Linux, specifically NixOS.
+AI & ML engineering student, into Linux, specifically NixOS.
  
 ## About me
  
